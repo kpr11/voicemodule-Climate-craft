@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/ClimateCraft/ClimateVoice/build/CMakeFiles/bootloader
+C:/ClimateCraft/ClimateVoice/build/CMakeFiles/bootloader.rule
+C:/ClimateCraft/ClimateVoice/build/CMakeFiles/bootloader-complete.rule
+C:/ClimateCraft/ClimateVoice/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/ClimateCraft/ClimateVoice/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/ClimateCraft/ClimateVoice/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/ClimateCraft/ClimateVoice/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/ClimateCraft/ClimateVoice/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/ClimateCraft/ClimateVoice/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/ClimateCraft/ClimateVoice/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
